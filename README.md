@@ -53,6 +53,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 
 - [Massive MCP Server](https://github.com/massive-com/mcp_massive) — Official MCP server for Massive (formerly Polygon.io) market data; needs a Massive API key (MIT).
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) — Filings, XBRL financials and insider forms from SEC EDGAR for MCP clients (AGPL-3.0).
+- [thuztra-checks](https://github.com/thuztra/thuztra-checks) — Python library and stdio MCP server for standalone backtest overfitting checks (PSR, Deflated Sharpe Ratio, PBO/CSCV, White's Reality Check), reporting each test independently (Apache-2.0).
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) — Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.
 
 ---
@@ -96,6 +97,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 - [Hummingbot](https://github.com/hummingbot/hummingbot) — Framework for market-making and arbitrage bots on crypto exchanges.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) — Free crypto trading bot with backtesting, hyper-optimisation and ML strategy support (FreqAI).
 - [Jesse](https://jesse.trade/) — Crypto trading framework for research and live trading.
+- [Thuztra](https://thuztra.com/) — Local desktop workbench that backtests Python trading strategies on a native Rust engine, logs every trial, runs curve-fit checks, and connects to coding agents via MCP.
 
 ### Which backtester?
 
